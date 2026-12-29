@@ -152,3 +152,11 @@ LIMIT 2;
 -- =========================================================================
 -- PART 3: THEORY ANSWERS - QUESTIONS 1, 2, AND 3
 -- =========================================================================
+
+/*
+Question 1:
+A foreign key in Bookings connects each user_id and match_id to a valid row
+in Users and Matches. The database rejects an insert or update that references
+a missing user or match, protecting referential integrity and preventing a
+ticket sale for a match that does not exist.
+*/
