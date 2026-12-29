@@ -327,7 +327,3 @@ OR LOWER(full_name) LIKE '%haque%'
 └── ERD.md          # Mermaid ERD source
 ```
 
----
-
-#   B 7 A 3  
- 
