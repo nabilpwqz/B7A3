@@ -20,4 +20,13 @@ erDiagram
         DECIMAL base_ticket_price
         VARCHAR match_status
     }
+
+    BOOKINGS {
+        INTEGER booking_id PK
+        INTEGER user_id FK
+        INTEGER match_id FK
+        VARCHAR seat_number
+        VARCHAR payment_status
+        DECIMAL total_cost
+    }
 ```
