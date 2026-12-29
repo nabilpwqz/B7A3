@@ -34,5 +34,7 @@ CREATE TABLE Matches (
     match_status VARCHAR(20) NOT NULL,
 
     CONSTRAINT chk_matches_ticket_price
-        CHECK (base_ticket_price >= 0)
+        CHECK (base_ticket_price >= 0),
+    CONSTRAINT chk_matches_status
+        CHECK (match_status IN ('Available', 'Selling Fast', 'Sold Out', 'Postponed'))
 );
