@@ -159,4 +159,10 @@ A foreign key in Bookings connects each user_id and match_id to a valid row
 in Users and Matches. The database rejects an insert or update that references
 a missing user or match, protecting referential integrity and preventing a
 ticket sale for a match that does not exist.
+
+Question 2:
+WHERE is evaluated on individual rows before grouping and aggregation, so
+COUNT(booking_id) is not available there. HAVING is evaluated after grouping
+and can filter aggregate results, such as groups whose COUNT(booking_id)
+exceeds a given value.
 */
