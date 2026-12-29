@@ -51,5 +51,7 @@ CREATE TABLE Bookings (
     total_cost DECIMAL(10, 2) NOT NULL,
 
     CONSTRAINT fk_bookings_user
-        FOREIGN KEY (user_id) REFERENCES Users(user_id)
+        FOREIGN KEY (user_id) REFERENCES Users(user_id),
+    CONSTRAINT fk_bookings_match
+        FOREIGN KEY (match_id) REFERENCES Matches(match_id)
 );
