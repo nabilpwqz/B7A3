@@ -53,5 +53,7 @@ CREATE TABLE Bookings (
     CONSTRAINT fk_bookings_user
         FOREIGN KEY (user_id) REFERENCES Users(user_id),
     CONSTRAINT fk_bookings_match
-        FOREIGN KEY (match_id) REFERENCES Matches(match_id)
+        FOREIGN KEY (match_id) REFERENCES Matches(match_id),
+    CONSTRAINT chk_bookings_total_cost
+        CHECK (total_cost >= 0)
 );
