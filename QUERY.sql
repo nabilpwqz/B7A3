@@ -55,5 +55,7 @@ CREATE TABLE Bookings (
     CONSTRAINT fk_bookings_match
         FOREIGN KEY (match_id) REFERENCES Matches(match_id),
     CONSTRAINT chk_bookings_total_cost
-        CHECK (total_cost >= 0)
+        CHECK (total_cost >= 0),
+    CONSTRAINT chk_bookings_payment_status
+        CHECK (payment_status IN ('Pending', 'Confirmed', 'Cancelled', 'Refunded'))
 );
