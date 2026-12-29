@@ -165,4 +165,10 @@ WHERE is evaluated on individual rows before grouping and aggregation, so
 COUNT(booking_id) is not available there. HAVING is evaluated after grouping
 and can filter aggregate results, such as groups whose COUNT(booking_id)
 exceeds a given value.
+
+Question 3:
+A primary key already enforces uniqueness, but uniqueness alone would allow
+multiple unknown values if NULL were permitted. Because NULL represents an
+unknown rather than a real value, forbidding it ensures every row has a
+definite identifier that can uniquely address and reference that row.
 */
