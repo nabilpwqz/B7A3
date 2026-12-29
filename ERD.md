@@ -3,4 +3,5 @@
 ```mermaid
 erDiagram
     USERS ||--o{ BOOKINGS : "places"
+    MATCHES ||--o{ BOOKINGS : "has"
 ```
