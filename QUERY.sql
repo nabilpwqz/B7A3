@@ -17,5 +17,8 @@ CREATE TABLE Users (
     full_name VARCHAR(100) NOT NULL,
     email VARCHAR(150) NOT NULL UNIQUE,
     role VARCHAR(20) NOT NULL,
-    phone_number VARCHAR(20)
+    phone_number VARCHAR(20),
+
+    CONSTRAINT chk_users_role
+        CHECK (role IN ('Ticket Manager', 'Football Fan'))
 );
