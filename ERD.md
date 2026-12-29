@@ -12,4 +12,12 @@ erDiagram
         VARCHAR role
         VARCHAR phone_number
     }
+
+    MATCHES {
+        INTEGER match_id PK
+        VARCHAR fixture
+        VARCHAR tournament_category
+        DECIMAL base_ticket_price
+        VARCHAR match_status
+    }
 ```
