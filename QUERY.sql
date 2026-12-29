@@ -48,5 +48,8 @@ CREATE TABLE Bookings (
     match_id INTEGER NOT NULL,
     seat_number VARCHAR(20),
     payment_status VARCHAR(20),
-    total_cost DECIMAL(10, 2) NOT NULL
+    total_cost DECIMAL(10, 2) NOT NULL,
+
+    CONSTRAINT fk_bookings_user
+        FOREIGN KEY (user_id) REFERENCES Users(user_id)
 );
