@@ -38,3 +38,15 @@ CREATE TABLE Matches (
     CONSTRAINT chk_matches_status
         CHECK (match_status IN ('Available', 'Selling Fast', 'Sold Out', 'Postponed'))
 );
+
+-- =========================================================================
+-- 3. CREATE BOOKINGS TABLE
+-- =========================================================================
+CREATE TABLE Bookings (
+    booking_id INTEGER PRIMARY KEY,
+    user_id INTEGER NOT NULL,
+    match_id INTEGER NOT NULL,
+    seat_number VARCHAR(20),
+    payment_status VARCHAR(20),
+    total_cost DECIMAL(10, 2) NOT NULL
+);
