@@ -1,0 +1,5 @@
+-- =========================================================================
+-- SYSTEM: Football Ticket Booking System Database Setup
+-- DESCRIPTION: DDL, sample data, SQL queries, and theory answers
+--               actual data types, relational keys, and check criteria.
+-- =========================================================================
