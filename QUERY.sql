@@ -59,3 +59,10 @@ CREATE TABLE Bookings (
     CONSTRAINT chk_bookings_payment_status
         CHECK (payment_status IN ('Pending', 'Confirmed', 'Cancelled', 'Refunded'))
 );
+
+
+-- =========================================================================
+-- DATA SEEDING: INSERT SAMPLE DATA INTO USERS
+-- =========================================================================
+INSERT INTO Users (user_id, full_name, email, role, phone_number) VALUES
+(1, 'Tanvir Rahman', 'tanvir@mail.com', 'Football Fan', '+8801711111111');
